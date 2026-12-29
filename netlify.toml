@@ -1,0 +1,16 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  included_files = ["api/**"]
+
+[[redirects]]
+  from = "/machine-doctor"
+  to = "/machine-doctor.html"
+  status = 200
+
+[[redirects]]
+  from = "/caros"
+  to = "/caros.html"
+  status = 200
